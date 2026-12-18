@@ -1,0 +1,118 @@
+{
+ "version": 1,
+ "series": [
+  {
+   "id": "shabbat",
+   "oeuvre": "Shabbat",
+   "nom": "Chabbat",
+   "nom_he": "שבת",
+   "daf_yomi": false,
+   "videos": [
+    {
+     "id": "Shabbat_2",
+     "daf": 2,
+     "titre": "Les sorties du Chabbat, deux qui sont quatre",
+     "duree": 603,
+     "vignette": "videos/Shabbat_2.jpg",
+     "page": "https://guemara.vercel.app/Shabbat_2_video.html",
+     "unite": "2a"
+    },
+    {
+     "id": "Shabbat_3",
+     "daf": 3,
+     "titre": "Huit ou douze, la main tendue dans un autre domaine",
+     "duree": 626,
+     "vignette": "videos/Shabbat_3.jpg",
+     "page": "https://guemara.vercel.app/Shabbat_3_video.html",
+     "unite": "3a"
+    },
+    {
+     "id": "Shabbat_4",
+     "daf": 4,
+     "titre": "La main chargée de fruits, le pain collé au four",
+     "duree": 655,
+     "vignette": "videos/Shabbat_4.jpg",
+     "page": "https://guemara.vercel.app/Shabbat_4_video.html",
+     "unite": "4a"
+    },
+    {
+     "id": "Shabbat_5",
+     "daf": 5,
+     "titre": "La main vaut quatre sur quatre, l'eau posée sur l'eau",
+     "duree": 653,
+     "vignette": "videos/Shabbat_5.jpg",
+     "page": "https://guemara.vercel.app/Shabbat_5_video.html",
+     "unite": "5a"
+    },
+    {
+     "id": "Shabbat_6",
+     "daf": 6,
+     "titre": "Les quatre domaines, quarante œuvres moins une",
+     "duree": 715,
+     "vignette": "videos/Shabbat_6.jpg",
+     "page": "https://guemara.vercel.app/Shabbat_6_video.html",
+     "unite": "6a"
+    }
+   ]
+  },
+  {
+   "id": "temurah",
+   "oeuvre": "Temurah",
+   "nom": "Temoura",
+   "nom_he": "תמורה",
+   "daf_yomi": true,
+   "videos": [
+    {
+     "id": "Temurah_2",
+     "daf": 2,
+     "titre": "L'échange d'une bête consacrée (héritier, femme, mineur, non-Juif)",
+     "duree": 630,
+     "vignette": "videos/Temurah_2.jpg",
+     "page": "https://guemara.vercel.app/Temurah_2_video.html",
+     "unite": "2a",
+     "jour": "2026-12-22"
+    },
+    {
+     "id": "Temurah_3",
+     "daf": 3,
+     "titre": "Les sacrifices des non-Juifs, les coups pour un interdit sans acte",
+     "duree": 733,
+     "vignette": "videos/Temurah_3.jpg",
+     "page": "https://guemara.vercel.app/Temurah_3_video.html",
+     "unite": "3a",
+     "jour": "2026-12-23"
+    },
+    {
+     "id": "Temurah_4",
+     "daf": 4,
+     "titre": "Maudire par le Nom, l'ordre des prélèvements, l'interdit réparable",
+     "duree": 757,
+     "vignette": "videos/Temurah_4.jpg",
+     "page": "https://guemara.vercel.app/Temurah_4_video.html",
+     "unite": "4a",
+     "jour": "2026-12-24"
+    },
+    {
+     "id": "Temurah_5",
+     "daf": 5,
+     "titre": "Un acte interdit a-t-il un effet ? Divorce, terouma, biens voués",
+     "duree": 816,
+     "vignette": "videos/Temurah_5.jpg",
+     "page": "https://guemara.vercel.app/Temurah_5_video.html",
+     "unite": "5a",
+     "jour": "2026-12-25"
+    },
+    {
+     "id": "Temurah_6",
+     "daf": 6,
+     "titre": "Vol, gage, péa, intérêt et animaux avec défaut",
+     "duree": 860,
+     "vignette": "videos/Temurah_6.jpg",
+     "page": "https://guemara.vercel.app/Temurah_6_video.html",
+     "unite": "6a",
+     "jour": "2026-12-26"
+    }
+   ]
+  }
+ ]
+}

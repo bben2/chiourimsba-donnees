@@ -52,6 +52,15 @@
      "vignette": "videos/Shabbat_6.jpg",
      "page": "https://guemara.vercel.app/Shabbat_6_video.html",
      "unite": "6a"
+    },
+    {
+     "id": "Shabbat_7",
+     "daf": 7,
+     "titre": "Karmelit, piliers, brique, figue collée au mur, roseau",
+     "duree": 924,
+     "vignette": "videos/Shabbat_7.jpg",
+     "page": "https://guemara.vercel.app/Shabbat_7_video.html",
+     "unite": "7a"
     }
    ]
   },

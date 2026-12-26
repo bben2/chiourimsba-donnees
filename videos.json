@@ -123,5 +123,55 @@
     }
    ]
   }
- ]
+ ],
+ "paracha": {
+  "id": "paracha",
+  "oeuvre": "paracha",
+  "nom": "Paracha",
+  "nom_he": "פרשה",
+  "daf_yomi": false,
+  "rubrique": "La paracha en vidéo",
+  "videos": [
+   {
+    "id": "Chemot_1",
+    "daf": 1,
+    "nom": "Chemot 1",
+    "titre": "Pourquoi ce livre s'appelle « Les Noms »",
+    "duree": 147,
+    "vignette": "videos/Chemot_1.jpg",
+    "page": "https://chiourimsba.vercel.app/chiourim/video-chemot.html?partie=1",
+    "unite": ""
+   },
+   {
+    "id": "Chemot_2",
+    "daf": 2,
+    "nom": "Chemot 2",
+    "titre": "Pourquoi le buisson ne se consume pas",
+    "duree": 144,
+    "vignette": "videos/Chemot_2.jpg",
+    "page": "https://chiourimsba.vercel.app/chiourim/video-chemot.html?partie=2",
+    "unite": ""
+   },
+   {
+    "id": "Chemot_3",
+    "daf": 3,
+    "nom": "Chemot 3",
+    "titre": "Les deux mots qui ouvrent la délivrance",
+    "duree": 143,
+    "vignette": "videos/Chemot_3.jpg",
+    "page": "https://chiourimsba.vercel.app/chiourim/video-chemot.html?partie=3",
+    "unite": ""
+   },
+   {
+    "id": "Vayehi",
+    "daf": 4,
+    "nom": "Vayé'hi",
+    "titre": "Pourquoi D.ieu a-t-il caché la fin de l'exil ?",
+    "duree": 716,
+    "vignette": "videos/Vayehi.jpg",
+    "page": "https://chiourimsba.vercel.app/chiourim/video-vayehi.html",
+    "unite": ""
+   }
+  ]
+ }
 }

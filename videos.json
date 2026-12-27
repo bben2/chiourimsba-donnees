@@ -120,6 +120,66 @@
      "page": "https://guemara.vercel.app/Temurah_6_video.html",
      "unite": "6a",
      "jour": "2026-12-26"
+    },
+    {
+     "id": "Temurah_7",
+     "daf": 7,
+     "titre": "Animal défectueux, sang, palmier et premier-né",
+     "duree": 1188,
+     "vignette": "videos/Temurah_7.jpg",
+     "page": "https://guemara.vercel.app/Temurah_7_video.html",
+     "unite": "7a",
+     "jour": "2026-12-27"
+    },
+    {
+     "id": "Temurah_8",
+     "daf": 8,
+     "titre": "Quand le premier-né appartient-il au kohen ?",
+     "duree": 1146,
+     "vignette": "videos/Temurah_8.jpg",
+     "page": "https://guemara.vercel.app/Temurah_8_video.html",
+     "unite": "8a",
+     "jour": "2026-12-28"
+    },
+    {
+     "id": "Temurah_9",
+     "daf": 9,
+     "titre": "Une brebis le matin, une autre le soir",
+     "duree": 1136,
+     "vignette": "videos/Temurah_9.jpg",
+     "page": "https://guemara.vercel.app/Temurah_9_video.html",
+     "unite": "9a",
+     "jour": "2026-12-29"
+    },
+    {
+     "id": "Temurah_10",
+     "daf": 10,
+     "titre": "Le cinquième, la temoura et le petit dans le ventre",
+     "duree": 1295,
+     "vignette": "videos/Temurah_10.jpg",
+     "page": "https://guemara.vercel.app/Temurah_10_video.html",
+     "unite": "10a",
+     "jour": "2026-12-30"
+    },
+    {
+     "id": "Temurah_11",
+     "daf": 11,
+     "titre": "Le petit dans le ventre de sa mère est-il déjà saint ?",
+     "duree": 1177,
+     "vignette": "videos/Temurah_11.jpg",
+     "page": "https://guemara.vercel.app/Temurah_11_video.html",
+     "unite": "11a",
+     "jour": "2026-12-31"
+    },
+    {
+     "id": "Temurah_12",
+     "daf": 12,
+     "titre": "Mélanges, mikvé et eaux de purification",
+     "duree": 1096,
+     "vignette": "videos/Temurah_12.jpg",
+     "page": "https://guemara.vercel.app/Temurah_12_video.html",
+     "unite": "12a",
+     "jour": "2027-01-01"
     }
    ]
   }

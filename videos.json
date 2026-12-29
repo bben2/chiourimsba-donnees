@@ -68,6 +68,17 @@
      "vignette": "videos/Enfants_6.jpg",
      "page": "https://chiourimsba.vercel.app/enfants/?v=matin_6",
      "unite": ""
+    },
+    {
+     "id": "Siman_1",
+     "daf": 7,
+     "nom": "Siman 1",
+     "titre": "Choul'han Aroukh : se lever le matin",
+     "duree": 605,
+     "vignette": "videos/Siman_1.jpg",
+     "page": "https://halakha.vercel.app/mishna-beroura/001.html?film",
+     "unite": "001",
+     "grands": true
     }
    ]
   },

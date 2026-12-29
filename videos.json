@@ -79,6 +79,17 @@
      "page": "https://halakha.vercel.app/mishna-beroura/001.html?film",
      "unite": "001",
      "grands": true
+    },
+    {
+     "id": "Siman_2",
+     "daf": 8,
+     "nom": "Siman 2",
+     "titre": "Choul'han Aroukh : s'habiller le matin",
+     "duree": 486,
+     "vignette": "videos/Siman_2.jpg",
+     "page": "https://halakha.vercel.app/mishna-beroura/002.html?film",
+     "unite": "002",
+     "grands": true
     }
    ]
   },

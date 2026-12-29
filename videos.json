@@ -38,6 +38,36 @@
      "vignette": "videos/Enfants_3.jpg",
      "page": "https://chiourimsba.vercel.app/enfants/?v=matin_3",
      "unite": ""
+    },
+    {
+     "id": "Enfants_4",
+     "daf": 4,
+     "nom": "Habits et chaussures",
+     "titre": "Dans quel ordre les mettre",
+     "duree": 65,
+     "vignette": "videos/Enfants_4.jpg",
+     "page": "https://chiourimsba.vercel.app/enfants/?v=matin_4",
+     "unite": ""
+    },
+    {
+     "id": "Enfants_5",
+     "daf": 5,
+     "nom": "Les tsitsit",
+     "titre": "Quatre coins, plein de fils",
+     "duree": 71,
+     "vignette": "videos/Enfants_5.jpg",
+     "page": "https://chiourimsba.vercel.app/enfants/?v=matin_5",
+     "unite": ""
+    },
+    {
+     "id": "Enfants_6",
+     "daf": 6,
+     "nom": "Bénédictions du matin",
+     "titre": "Quatre cadeaux, quatre bénédictions",
+     "duree": 66,
+     "vignette": "videos/Enfants_6.jpg",
+     "page": "https://chiourimsba.vercel.app/enfants/?v=matin_6",
+     "unite": ""
     }
    ]
   },

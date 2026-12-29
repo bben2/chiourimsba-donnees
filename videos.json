@@ -274,8 +274,18 @@
   "rubrique": "La paracha en vidéo",
   "videos": [
    {
-    "id": "Chemot_1",
+    "id": "Chemot_cri",
     "daf": 1,
+    "nom": "Chemot",
+    "titre": "Pourquoi la délivrance commence par un cri",
+    "duree": 654,
+    "vignette": "videos/Chemot_cri.jpg",
+    "page": "https://chiourimsba.vercel.app/chiourim/video-ils-crierent.html",
+    "unite": ""
+   },
+   {
+    "id": "Chemot_1",
+    "daf": 2,
     "nom": "Chemot 1",
     "titre": "Pourquoi ce livre s'appelle « Les Noms »",
     "duree": 147,
@@ -285,7 +295,7 @@
    },
    {
     "id": "Chemot_2",
-    "daf": 2,
+    "daf": 3,
     "nom": "Chemot 2",
     "titre": "Pourquoi le buisson ne se consume pas",
     "duree": 144,
@@ -295,7 +305,7 @@
    },
    {
     "id": "Chemot_3",
-    "daf": 3,
+    "daf": 4,
     "nom": "Chemot 3",
     "titre": "Les deux mots qui ouvrent la délivrance",
     "duree": 143,
@@ -305,7 +315,7 @@
    },
    {
     "id": "Vayehi",
-    "daf": 4,
+    "daf": 5,
     "nom": "Vayé'hi",
     "titre": "Pourquoi D.ieu a-t-il caché la fin de l'exil ?",
     "duree": 716,

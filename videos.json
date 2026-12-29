@@ -2,6 +2,46 @@
  "version": 1,
  "series": [
   {
+   "id": "enfants",
+   "oeuvre": "enfants",
+   "nom": "Enfants",
+   "nom_he": "ילדים",
+   "daf_yomi": false,
+   "rubrique": "Pour les enfants",
+   "videos": [
+    {
+     "id": "Enfants_1",
+     "daf": 1,
+     "nom": "Modé ani",
+     "titre": "Ton premier mot du matin",
+     "duree": 39,
+     "vignette": "videos/Enfants_1.jpg",
+     "page": "https://chiourimsba.vercel.app/enfants/?v=matin_1",
+     "unite": ""
+    },
+    {
+     "id": "Enfants_2",
+     "daf": 2,
+     "nom": "Nétilat du matin",
+     "titre": "Ton premier geste",
+     "duree": 60,
+     "vignette": "videos/Enfants_2.jpg",
+     "page": "https://chiourimsba.vercel.app/enfants/?v=matin_2",
+     "unite": ""
+    },
+    {
+     "id": "Enfants_3",
+     "daf": 3,
+     "nom": "Après les toilettes",
+     "titre": "La bénédiction Achère yatsar",
+     "duree": 71,
+     "vignette": "videos/Enfants_3.jpg",
+     "page": "https://chiourimsba.vercel.app/enfants/?v=matin_3",
+     "unite": ""
+    }
+   ]
+  },
+  {
    "id": "shabbat",
    "oeuvre": "Shabbat",
    "nom": "Chabbat",
